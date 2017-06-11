@@ -1,0 +1,1 @@
+Welcome to the asdasdad wiki!Бла бла бла бла бла бла бла бла
